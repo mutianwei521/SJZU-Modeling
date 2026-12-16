@@ -1,12 +1,14 @@
 # SJZU-Modeling · 沈阳建筑大学浑南校区
 
-[![从校园上空俯瞰方院、稻田、中央水系与运动场](campus.jpg)](https://mutianwei521.github.io/SJZU-Modeling/)
+<h2 align="center"><a href="https://mutianwei521.github.io/SJZU-Modeling/">点击进入三维校园 →</a></h2>
+
+[![点击进入沈阳建筑大学三维校园。全景标注北门、教学区、建筑长廊、研祥图书馆、稻田景观、第一运动场、体育中心和学生生活区](campus.jpg)](https://mutianwei521.github.io/SJZU-Modeling/)
 
 从北门进来，绕过校名墙，穿过品三广场，沿着长廊往东走。到鹏程桥上停一会儿，转过身，就能看见研祥图书馆映在水里。要是赶上秋天，记得去稻田边看看。
 
 这次把沈阳建筑大学浑南校区搬进了浏览器。用地图定下楼群、道路和水岸的位置，再对照学校公开的照片，给教学楼补上架空层，给图书馆砌上红砖，也在新宁科学会堂的银灰色弧墙上排好了六个大字。站在同一座桥上，从春天的花瓣看到冬天的雪，只要按几下 `T`。
 
-**[走进三维校园](https://mutianwei521.github.io/SJZU-Modeling/)** · [逐栋看立面](https://mutianwei521.github.io/SJZU-Modeling/facades.html) · [到新宁科学会堂门前](https://mutianwei521.github.io/SJZU-Modeling/#1276696504) · [看 16 秒四季短片](https://mutianwei521.github.io/SJZU-Modeling/weather.mp4)
+[逐栋看立面](https://mutianwei521.github.io/SJZU-Modeling/facades.html) · [到新宁科学会堂门前](https://mutianwei521.github.io/SJZU-Modeling/#1276696504) · [看 16 秒四季短片](https://mutianwei521.github.io/SJZU-Modeling/weather.mp4)
 
 如果这里有你上课、散步或拍毕业照的地方，欢迎点一颗 ⭐ **Star**。哪扇门开错了方向，哪段路少了一排树，也欢迎[提一个 Issue](https://github.com/mutianwei521/SJZU-Modeling/issues)，写上楼名和你当时站的位置。
 
