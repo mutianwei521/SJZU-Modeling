@@ -12,7 +12,7 @@
 
 如果这里有你上课、散步或拍毕业照的地方，欢迎点一颗 ⭐ **Star**。哪扇门开错了方向，哪段路少了一排树，也欢迎[提一个 Issue](https://github.com/mutianwei521/SJZU-Modeling/issues)，写上楼名和你当时站的位置。
 
-校园里有 **150 个可搜索地点**、**32 个漫游起点**。静态秋景模型包含 **1,751,630 个三角面**和 **3,736 棵树**。树的位置与品种按环境模拟，网页里的近景枝叶、花瓣和雨雪另行绘制。
+校园里有 **153 个可搜索地点**、**35 个漫游起点**。静态秋景模型包含 **1,853,092 个三角面**和 **3,740 棵树**。树的位置与品种按环境模拟，网页里的近景枝叶、花瓣和雨雪另行绘制。
 
 ## 在浑南校区走一圈
 
@@ -21,6 +21,8 @@
 | [![北门校名墙后方的四根石柱，点击进入广场](north-gate.jpg)](https://mutianwei521.github.io/SJZU-Modeling/#gate-plaza) | [![从水岸望向建筑长廊和倒影](gallery.jpg)](gallery.jpg) |
 | **长廊西端 · 学森广场** | **长廊东端 · 铁石广场** |
 | [![从西端阶梯上长廊，点击开始漫游](gallery-west.jpg)](https://mutianwei521.github.io/SJZU-Modeling/#gallery-west) | [![铁石广场旁的长廊阶梯，点击开始漫游](gallery-east.jpg)](https://mutianwei521.github.io/SJZU-Modeling/#gallery-east) |
+| **过桥后的葡萄藤廊** | **稻田边的红砖风车** |
+| [![夏天从葡萄架下穿过](grape-trellis.jpg)](https://mutianwei521.github.io/SJZU-Modeling/#grape-trellis) | [![从稻田看向风车和 C4 馆](rice-windmill.jpg)](https://mutianwei521.github.io/SJZU-Modeling/#rice-windmill) |
 | **鹏程桥上的春风** | **图书馆前的夏雨** |
 | [![花瓣从图书馆前的花树旁飘过](spring.jpg)](spring.jpg) | [![雨中的桥面和研祥图书馆](summer.jpg)](summer.jpg) |
 | **秋天的稻田** | **落雪的新宁科学会堂** |
@@ -31,6 +33,8 @@
 ## 怎么逛
 
 - **先认路。** 打开[全景](https://mutianwei521.github.io/SJZU-Modeling/)，拖动旋转，滚轮拉近。点右边的 `2D` 看正北朝上的总图。按 `/` 搜「甲2」「图书馆」或自己的公寓楼号。
+- **过桥看藤廊。** 从[鹏程桥西岸](https://mutianwei521.github.io/SJZU-Modeling/#pengcheng-bridge)按住 `W` 一直走，穿过路口就到[葡萄藤廊](https://mutianwei521.github.io/SJZU-Modeling/#grape-trellis)。夏天藤叶在步道上投下斑驳的影子，冬天能看清整个拱架。
+- **到稻田边看风车。** 在[稻田风车](https://mutianwei521.github.io/SJZU-Modeling/#rice-windmill)停一会儿，四片风翼会慢慢转动。系统开启“减少动态效果”时风翼会暂停。风车位置和朝向按照片与附近的小屋轮廓估算，未经实测。
 - **从品三广场上楼。** 从 [E1 大台阶](https://mutianwei521.github.io/SJZU-Modeling/#e1-steps)或 [E2 大台阶](https://mutianwei521.github.io/SJZU-Modeling/#e2-steps)上到平台，穿过采光顶两边的任一玻璃门厅，就能进入长廊二层。
 - **沿着长廊走。** 从[西端阶梯](https://mutianwei521.github.io/SJZU-Modeling/#gallery-west)上二层，一路向东走到[铁石广场](https://mutianwei521.github.io/SJZU-Modeling/#gallery-east)。想上三层看风景，就从东端二层平台的[露天步道入口](https://mutianwei521.github.io/SJZU-Modeling/#gallery-roof)再上一段楼梯。
 - **逛逛商业街。** 从[建苑里商业街入口](https://mutianwei521.github.io/SJZU-Modeling/#commercial-street)沿着顶棚往里走。按 `F` 切回鸟瞰，就能看到顶棚与长廊三层步道齐平。
