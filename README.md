@@ -12,7 +12,7 @@
 
 如果这里有你上课、散步或拍毕业照的地方，欢迎点一颗 ⭐ **Star**。哪扇门开错了方向，哪段路少了一排树，也欢迎[提一个 Issue](https://github.com/mutianwei521/SJZU-Modeling/issues)，写上楼名和你当时站的位置。
 
-校园里有 **153 个可搜索地点**、**35 个漫游起点**。静态秋景模型包含 **1,853,092 个三角面**和 **3,740 棵树**。树的位置与品种按环境模拟，网页里的近景枝叶、花瓣和雨雪另行绘制。
+校园里有 **169 个可搜索地点**、**49 个漫游起点**。静态秋景模型包含 **1,981,157 个三角面**和 **3,751 棵树**。树的位置与品种按环境模拟，网页里的近景枝叶、花瓣和雨雪另行绘制。
 
 ## 在浑南校区走一圈
 
@@ -36,7 +36,7 @@
 - **过桥看藤廊。** 从[鹏程桥西岸](https://mutianwei521.github.io/SJZU-Modeling/#pengcheng-bridge)按住 `W` 一直走，穿过路口就到[葡萄藤廊](https://mutianwei521.github.io/SJZU-Modeling/#grape-trellis)。夏天藤叶在步道上投下斑驳的影子，冬天能看清整个拱架。
 - **到稻田边看风车。** 在[稻田风车](https://mutianwei521.github.io/SJZU-Modeling/#rice-windmill)停一会儿，四片风翼会慢慢转动。系统开启“减少动态效果”时风翼会暂停。风车位置和朝向按照片与附近的小屋轮廓估算，未经实测。
 - **从品三广场上楼。** 从 [E1 大台阶](https://mutianwei521.github.io/SJZU-Modeling/#e1-steps)或 [E2 大台阶](https://mutianwei521.github.io/SJZU-Modeling/#e2-steps)上到平台，穿过采光顶两边的任一玻璃门厅，就能进入长廊二层。
-- **沿着长廊走。** 从[西端阶梯](https://mutianwei521.github.io/SJZU-Modeling/#gallery-west)上二层，一路向东走到[铁石广场](https://mutianwei521.github.io/SJZU-Modeling/#gallery-east)。想上三层看风景，就从东端二层平台的[露天步道入口](https://mutianwei521.github.io/SJZU-Modeling/#gallery-roof)再上一段楼梯。
+- **沿着长廊走。** 从[西端阶梯](https://mutianwei521.github.io/SJZU-Modeling/#gallery-west)上二层，一路向东走到[铁石广场](https://mutianwei521.github.io/SJZU-Modeling/#gallery-east)。在西端面向长廊，红墙左侧直通二层，右侧沿[折返梯](https://mutianwei521.github.io/SJZU-Modeling/#gallery-west-roof)上三层。也可以从[廊内](https://mutianwei521.github.io/SJZU-Modeling/#gallery-west-inside)或东端二层平台的[露天步道入口](https://mutianwei521.github.io/SJZU-Modeling/#gallery-roof)再上一段楼梯。
 - **逛逛商业街。** 从[建苑里商业街入口](https://mutianwei521.github.io/SJZU-Modeling/#commercial-street)沿着顶棚往里走。按 `F` 切回鸟瞰，就能看到顶棚与长廊三层步道齐平。
 - **想看水面倒影。** 按 `F` 进入漫游，在左上角选「长廊下」。用 `W A S D` 移动，按住 `Shift` 快走，拖动鼠标环顾。手机上用左侧摇杆走，右手滑动转身。
 - **在桥上等一场雪。** 起点选「研祥图书馆」，按 `T` 换季，按 `Y` 开关天气。点右上角的「日间」切到黄昏，看看哪几扇窗亮了。系统开启减少动态效果时，第一次进入需手动打开天气。
@@ -59,7 +59,7 @@
 
 Three.js 在浏览器里生成校园。换季时调整树冠、稻株、地面和水面。花瓣、雨丝、落叶和雪花随风运动，依据屋顶高度和场景深度判断遮挡。天气由季节控制，不读取实况天气。
 
-本仓库提供网页发布版。`index.html` 约 18.3 MB，内含引擎、场景数据、材质与漫游控制。`facades.html` 是立面档案，`weather.mp4` 是从网页录制的四季短片，图集取自实际模型渲染。浏览校园时无需加载短片或图集。
+本仓库提供网页发布版。`index.html` 约 18.5 MB，内含引擎、场景数据、材质与漫游控制。`facades.html` 是立面档案，`weather.mp4` 是从网页录制的四季短片，图集取自实际模型渲染。浏览校园时无需加载短片或图集。
 
 </details>
 
